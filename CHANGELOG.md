@@ -1,0 +1,21 @@
+# Oʻzgarishlar tarixi
+
+## 2.1.0 — 2026-12-11
+
+- Yangi versiya yuklab olingach, oynada "Qayta ishga tushirish" tugmasi chiqadi
+- Ilova oynasi ochilganda ham yangilanish tekshiriladi
+
+## 2.0.0 — 2026-12-11
+
+- Ilovaning yangi nomi: Alifbek
+- Yangi koʻrinish, yorugʻ va qorongʻi mavzu
+- Notoʻgʻri almashgan harf Backspace bilan qaytadi
+- Oʻng Alt yoki alohida tugma bilan yozish
+- Belgilangan matnni oʻgirish: `Ctrl+Alt+X`
+- Yangi alifbodan eski lotinga oʻgirish
+- Uch til: oʻzbekcha, ruscha, inglizcha
+- Istisno dasturlarni roʻyxatdan tanlash
+
+## 1.5.0 — 2026-12-11
+
+- Birinchi ochiq versiya
