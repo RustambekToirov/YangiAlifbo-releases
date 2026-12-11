@@ -1,5 +1,10 @@
 # Oʻzgarishlar tarixi
 
+## 2.8.0 — 2026-12-11
+
+- Alifbekni sichqonchasiz boshqarish mumkin: strelkalar bilan yuriladi, `Enter` bilan bosiladi, `Esc` bilan yopiladi
+- `Ctrl+Alt+A` Alifbek oynasini istalgan joydan ochadi
+
 ## 2.7.0 — 2026-12-11
 
 - Yozish sahifasi soddalashdi: katta yoqish tugmasi, sinash joyi va hujjat oʻgirish tugmasi
