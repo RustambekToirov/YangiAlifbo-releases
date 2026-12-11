@@ -1,5 +1,11 @@
 # Oʻzgarishlar tarixi
 
+## 2.4.0 — 2026-12-11
+
+- Sozlamalarda har bir belgi ostida hozir nima boʻlayotgani yozib turadi
+- Sozlamalarning oʻzida yozib sinab koʻrish mumkin
+- Yozish usullari oʻchirilgan boʻlsa, ilova ogohlantiradi
+
 ## 2.3.0 — 2026-12-11
 
 - Sozlamalar soddalashdi: hammasi bitta sahifada
