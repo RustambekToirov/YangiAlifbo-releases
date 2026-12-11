@@ -1,5 +1,11 @@
 # Oʻzgarishlar tarixi
 
+## 2.5.0 — 2026-12-11
+
+- Yozish sahifasidagi klaviatura uchta usulni jonli koʻrsatadi
+- Bosilgan joy sariq ramkada qolib ketmaydi
+- Keng ekranda sozlamalar ikki ustun boʻladi
+
 ## 2.4.0 — 2026-12-11
 
 - Sozlamalarda har bir belgi ostida hozir nima boʻlayotgani yozib turadi
