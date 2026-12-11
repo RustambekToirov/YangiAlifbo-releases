@@ -1,5 +1,10 @@
 # Oʻzgarishlar tarixi
 
+## 2.2.0 — 2026-12-11
+
+- "Ilova haqida" sahifasi: muallif, versiya, maxfiylik, taklif yuborish
+- Internet boʻlmaganda "Yangi versiya topilmadi" deb yozmaydi, internetni tekshirishni aytadi
+
 ## 2.1.0 — 2026-12-11
 
 - Yangi versiya yuklab olingach, oynada "Qayta ishga tushirish" tugmasi chiqadi
