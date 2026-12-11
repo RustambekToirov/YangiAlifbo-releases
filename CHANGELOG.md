@@ -1,5 +1,12 @@
 # Oʻzgarishlar tarixi
 
+## 2.6.0 — 2026-12-11
+
+- Alifbek hamma dasturda va toʻliq ekranda ishlaydi. Faqat buyruq oynalari, parol saqlovchi dasturlar va E-IMZO boshida oʻchiq, administrator nomidan ochilgan dasturlarda ishlamaydi
+- `Ctrl+Alt+Y` bilan oʻchirilgan dasturni eslab qoladi
+- Yangi versiyani kechikmasdan topadi
+- Oyna kichik ekranga ham, katta ekranga ham moslashadi
+
 ## 2.5.0 — 2026-12-11
 
 - Yozish sahifasidagi klaviatura uchta usulni jonli koʻrsatadi
