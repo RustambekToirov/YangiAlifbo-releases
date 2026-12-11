@@ -1,5 +1,11 @@
 # Oʻzgarishlar tarixi
 
+## 2.3.0 — 2026-12-11
+
+- Sozlamalar soddalashdi: hammasi bitta sahifada
+- Istisno soʻzlar va dasturlar alohida oynada tanlanadi
+- "Ilova haqida" sahifasi ixchamlashdi
+
 ## 2.2.0 — 2026-12-11
 
 - "Ilova haqida" sahifasi: muallif, versiya, maxfiylik, taklif yuborish
