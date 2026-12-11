@@ -1,5 +1,11 @@
 # Oʻzgarishlar tarixi
 
+## 2.7.0 — 2026-12-11
+
+- Yozish sahifasi soddalashdi: katta yoqish tugmasi, sinash joyi va hujjat oʻgirish tugmasi
+- Klaviatura darsi "Qanday yoziladi?" tugmasi bilan ochiladi
+- Sozlamalarda faqat eng keraklilari koʻrinadi, qolgani "Qoʻshimcha sozlamalar" ichida
+
 ## 2.6.0 — 2026-12-11
 
 - Alifbek hamma dasturda va toʻliq ekranda ishlaydi. Faqat buyruq oynalari, parol saqlovchi dasturlar va E-IMZO boshida oʻchiq, administrator nomidan ochilgan dasturlarda ishlamaydi
